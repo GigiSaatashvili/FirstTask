@@ -23,8 +23,10 @@ public class Main {
 
         int[] numbers = {10, 20, 30, 40, 50, 60, 70, 80, 90};
 
-        for (int j = 0; i < numbers.length; j++) {
-            System.out.println(j);
+        for (int j = 0; j < numbers.length; j++) {
+            if (j == 4) {continue; }
+
+            System.out.println(numbers[j]);
         }
 
     }
